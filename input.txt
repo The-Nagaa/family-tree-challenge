@@ -1,0 +1,24 @@
+# sample test cases from the coding challenge
+
+# example from the PDF
+ADD_CHILD Flora Minerva Female
+GET_RELATIONSHIP Remus Maternal-Aunt
+GET_RELATIONSHIP Minerva Siblings
+
+# sample 1 - person not in tree
+ADD_CHILD Luna Lola Female
+GET_RELATIONSHIP Luna Maternal-Aunt
+
+# sample 2 - adding child to a male (should fail)
+ADD_CHILD Ted Bella Female
+GET_RELATIONSHIP Remus Siblings
+
+# sample 3 - sister in law
+GET_RELATIONSHIP Lily Sister-In-Law
+
+# more relationship tests
+GET_RELATIONSHIP Hugo Paternal-Uncle
+GET_RELATIONSHIP Draco Maternal-Aunt
+GET_RELATIONSHIP James Brother-In-Law
+GET_RELATIONSHIP Victoire Son
+GET_RELATIONSHIP Ronald Daughter
